@@ -19,6 +19,7 @@ Run it only when I ask. Nothing runs on a schedule.
 | HA custom integration | `attribute_as_sensor` | `main`         |                                         |
 | HA custom integration | `response_as_sensor`  | `main`         |                                         |
 | Other                 | `dotfiles`            | `main`         | Only the files under "All repositories" |
+| Other                 | `gjohansson-ST`       | `main`         | Only `.github/FUNDING.yml`              |
 
 Sync only the repositories in this table. Add a repository only when I ask.
 
@@ -32,6 +33,7 @@ Sync only the files listed here. Each entry says which repositories get the file
 
 ### All repositories, including `dotfiles`
 
+- `.github/FUNDING.yml`: same, with GitHub Sponsors, Ko-fi and Buy Me a Coffee. It is also in `gjohansson-ST`. It replaces the libraries' `.github/FUNDING.yaml`.
 - `.github/labels.yml`: union. It contains every label from every repository.
 - `.github/workflows/labels.yaml`: per repository, the trigger branch.
 - `renovate.json`: union. It contains all rules from all repositories, without `enabledManagers`. `dotfiles` also has a custom manager for tool versions in its workflows. Keep it in `dotfiles` only.
@@ -44,7 +46,6 @@ Sync only the files listed here. Each entry says which repositories get the file
 - `.github/workflows/stale.yaml`: same.
 - `.github/CODE_OF_CONDUCT.md`: same.
 - `.github/CODEOWNERS`: same.
-- `.github/FUNDING.yml`: same, with GitHub Sponsors, Ko-fi and PayPal. It replaces the libraries' `.github/FUNDING.yaml`.
 - `.github/ISSUE_TEMPLATE/bug_report.md`: same, the bug report form. It replaces the libraries' `.github/ISSUE_TEMPLATE.md`.
 - `.github/CONTRIBUTING.md`: per repository, the repository name in the issue and pull request links.
 - `.github/workflows/release-drafter.yaml`: per repository, the trigger branch. The release header with the name and the star and sponsor line is in all repositories. The line with the required Home Assistant version is only where `hacs.json` exists.
