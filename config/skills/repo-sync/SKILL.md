@@ -18,6 +18,7 @@ Run it only when I ask. Nothing runs on a schedule.
 | Python library        | `pytrafikverket`      | `master`       |                                         |
 | HA custom integration | `attribute_as_sensor` | `main`         |                                         |
 | HA custom integration | `response_as_sensor`  | `main`         |                                         |
+| HA custom integration | `weather_helper`      | `main`         |                                         |
 | Other                 | `dotfiles`            | `main`         | Only the files under "All repositories" |
 | Other                 | `gjohansson-ST`       | `main`         | Only `.github/FUNDING.yml`              |
 
