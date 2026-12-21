@@ -24,6 +24,12 @@ Run it only when I ask. Nothing runs on a schedule.
 
 Sync only the repositories in this table. Add a repository only when I ask.
 
+### `sector`
+
+`sector` (default branch `master`) is not in the table. Another person maintains it, and only some of its files are managed from here. It has no fixed file list, and it keeps its CI in combined workflows, so the files under "Files" do not map onto it.
+
+Each time this skill runs, for a drift report or for a rollout, ask me whether to do something for `sector` too. Say what the sync would mean for `sector`, for example which of the files it has. Do not change `sector` until I answer.
+
 ## Files
 
 Sync only the files listed here. Each entry says which repositories get the file and how it syncs:
