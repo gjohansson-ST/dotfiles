@@ -60,6 +60,17 @@ setup_claude_plugins() {
 
 echo
 echo "** Setting up Claude Code plugins"
+# The VS Code extension brings its own claude, which is not on the PATH
+if ! command -v claude >/dev/null 2>&1; then
+    extension_claude="$(
+        for candidate in ~/.vscode-server{,-insiders}/extensions/anthropic.claude-code-*/resources/native-binary/claude; do
+            [ -x "$candidate" ] && echo "$candidate"
+        done | sort -V | tail -n 1
+    )"
+    if [ -n "$extension_claude" ]; then
+        PATH="$(dirname "$extension_claude"):$PATH"
+    fi
+fi
 if ! command -v claude >/dev/null 2>&1; then
     echo -e "${YELLOW}Claude Code is not installed, skipping plugins${NC}"
 elif ! setup_claude_plugins; then

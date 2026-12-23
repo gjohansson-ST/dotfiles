@@ -39,7 +39,7 @@ git clone https://github.com/gjohansson-ST/dotfiles.git ~/dotfiles
 2. It adds this repository as the plugin marketplace `gjohansson-skills`, directly from the local clone.
 3. It installs the plugins, or updates them when they are installed.
 
-The script can run again at any time. When Claude Code is not installed, it skips the plugins. When a plugin step fails, it prints a warning and continues.
+The script can run again at any time. When `claude` is not on the `PATH`, it uses the one from the Claude Code extension for VS Code. When it finds neither, it skips the plugins. When a plugin step fails, it prints a warning and continues.
 
 Because of the links and the local marketplace, a change in the clone applies to Claude Code without a new install. Pull the clone to get changes from GitHub, and start a new Claude Code session to load them.
 
