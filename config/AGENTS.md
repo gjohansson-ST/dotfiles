@@ -88,6 +88,8 @@
 - Reply to a comment, resolve a thread, mark a PR ready or post any comment only when I ask. Show me the text first when I have not given it.
 - Never reply to a comment or review that only asks to fix merge conflicts. Fixing the conflicts is enough.
 - A "changes requested" review that is already addressed stays until the reviewer re-reviews. Tell me. Do not ask the reviewer yourself.
+- End each inline review comment that AI wrote or helped to write with a disclaimer. Put it on a separate line below the comment text, after an empty line, in small italic text: `<sub><i>AI helped writing this comment</i></sub>`.
+- When I ask for an approval and give no text, use "LGTM 👍" as the review text.
 
 ## Other information
 
