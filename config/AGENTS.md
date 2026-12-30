@@ -86,6 +86,7 @@
 - Check each claim of a bot reviewer (Copilot and others) against the code before you change anything. Some claims are wrong.
 - Bots often report scope creep as a bug: a problem that existed before the PR, an edge case outside the goal of the PR, extra hardening, or a change to code that the PR does not touch. Ask me before you act on those, and on every comment that is not a clear bug this PR causes. If you are not sure, ask.
 - Reply to a comment, resolve a thread, mark a PR ready or post any comment only when I ask. Show me the text first when I have not given it.
+- Exception: after you fix something that a review thread reports, reply in that thread (for example "Fixed, thanks.") and resolve it directly. Do not wait for me to confirm. A decline or any other reply still needs my approval first.
 - Never reply to a comment or review that only asks to fix merge conflicts. Fixing the conflicts is enough.
 - A "changes requested" review that is already addressed stays until the reviewer re-reviews. Tell me. Do not ask the reviewer yourself.
 - End each inline review comment that AI wrote or helped to write with a disclaimer. Put it on a separate line below the comment text, after an empty line, in small italic text: `<sub><i>AI helped writing this comment</i></sub>`.
