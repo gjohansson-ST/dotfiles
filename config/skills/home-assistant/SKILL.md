@@ -15,7 +15,7 @@ These rules add to `~/.claude/CLAUDE.md` and to the `AGENTS.md` of the repositor
 
 ## Repositories
 
-- **Push access**: I can push to all `home-assistant` repositories except `home-assistant/frontend`. For the frontend, push to the `gjohansson-ST` fork and open the PR with `--head gjohansson-ST:<branch>`.
+- **Push access**: I can push to all `home-assistant` repositories, including `home-assistant/frontend`. Push PR branches to `origin`, not to a `gjohansson-ST` fork.
 - **HACS custom integrations**: I never have push access. Fork to `gjohansson-ST` with `gh repo fork <owner>/<repo> --clone` into the scratchpad. Open the PR with `--head gjohansson-ST:<branch>`. No need to ask first.
 - **Custom integration releases**: before a version bump, run `gh release list -R <repo>`. If a draft release newer than the latest release exists, keep its version.
 - **Custom integration sources**: the copy for the `custom-integration-sources` skill is at `/workspaces/core/config/custom_integration_sources`. Sync it with `python3 -m script.sync_custom_integrations --dest config/custom_integration_sources`.
